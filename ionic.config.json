@@ -1,0 +1,7 @@
+{
+  "name": "estadisticaVb",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
